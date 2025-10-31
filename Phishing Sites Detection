@@ -1,0 +1,55 @@
+
+
+In this lab, you will learn to detect a phishing site using Netcraft.
+
+Phishing is a technique used to acquire information through deception using electronic communications.
+Tool used
+
+Netcraft: This provides Internet security services for a large number of use cases, including cybercrime detection and disruption, application testing, and PCI scanning.
+Instructions
+Caution
+Click the Reset button before performing the lab. Reset
+
+    STEP 1
+    From the desktop, open Google Chrome.
+    Caution
+    If the Restore pages? prompt appears, close it.
+    STEP 2
+    Type the URL as http://toolbar.netcraft.com/ and press Enter.
+    Caution
+    If any warning message appears, click Accept.
+    STEP 3
+    In the Netcraft mobile apps, email and browser extensions | Netcraft window, scroll down, and under Browser Protection, click LEARN MORE.
+    STEP 4
+    In the Endpoint Phishing & Cybercrime Protection | Netcraft window, scroll down, and under Download the extension today, click the Chrome (The figure shows the Chrome icon.
+    ) icon.
+    STEP 5
+    In the Netcraft Extension - Chrome Web Store window, click Add to Chrome.
+    STEP 6
+    In the Add "Netcraft Extention"? dialog box, click Add extension.
+    STEP 7
+    Observe the message Netcraft Extension has been added to Chrome. Click Close on the prompt that appears.
+    STEP 8
+    In Google Chrome, add a new tab and browse to www.google.com
+    STEP 9
+    At the upper-right corner, click the Extensions (The Extensions toolbar icon
+    ) icon and then click the Netcraft Extension option, and observe the Site Report.
+
+    The figure shows the Site Report for www.google.com.
+    Figure 1: Site Report
+    STEP 10
+    Click the Site Report link and wait for the report to load in a new tab. Observe the detailed Site Report.
+    Caution
+    If any warning message appears, click ACCEPT COOKIES.
+    The figure shows the detailed Site Report of the site www.google.com.
+    Figure 2: Site report
+    STEP 11
+    Close all windows.
+
+video button press enter to play video
+Lesson
+Social Engineering and Wireless Security
+Phishing Attacks
+Exam Objectives
+4. Network and Perimeter Hacking
+4.2. Social Engineering
